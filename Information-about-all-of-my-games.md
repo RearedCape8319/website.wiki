@@ -1,4 +1,2 @@
-# Information about all of my games
-
 ### Tic-Tac-Toe
 The user will click a square in the 3x3 grid shown on the screen. If it is their turn, which it is to begin with, an O will be placed in that spot. If the user's new piece causes them to win or draw the game, the game will end here. Otherwise, the computer will immediately take a turn and place an X in the spot it thinks is best for itself. Again, if this move causes a win or draw, the game will end. When a player wins, the header of the page will declare a winner, where 1 is the player and -1 is the computer. 0 will be the winner if a draw occurs.
