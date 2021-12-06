@@ -1,0 +1,8 @@
+## How to get information about the projects in my website?
+Two more wiki pages are included in this github repo. The first will give you information about my demonstration projects. These are designed to show off something, provide animation, ect. with little or no input from the user. The corresponding wiki page will give you information about what each project does. The second will give you information about my game projects. These are designed to have an objective for the user to complete, however simple it may be, where a big portion of functionality will rely on user input. These game projects are designed for entertainment purposes only.
+
+## When will the website be updated with fixes or new projects?
+The site is my own little side project I am working on while studying at University. As a student, I do not have full time availability to work on this, as should be evident by the quality of the projects. I will mostly prioritise making working projects that may be incomplete or sometimes break, and will work on fixing bugs/issues and design changes infrequently.
+
+## Can I use your site and/or code myself?
+Yes. Everything in this github repo is free to use by anyone under the MIT Licence. More information is available in the LICENCE document in the code store, but basically I am happy for anyone to take as much or as little of what I have made and do whatever they want with it.
