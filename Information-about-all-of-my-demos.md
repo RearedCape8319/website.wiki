@@ -1,2 +1,0 @@
-### Sierpinski Triangle
-This demonstration uses a quirk of mathematics to generate the Sierpinski Triangle fractal. The program draws the outline of a triangle then chooses a random point on the screen, not necessary inside of the triangle. The point then continuously chooses a random corner of the triangle and instantly moves halfway between its current location and the chosen corner. Plotting all of the landing spots of the point will lead to an approximation of the Sierpinski Triangle being drawn to the screen.
