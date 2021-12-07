@@ -1,4 +1,5 @@
-### All Future Projects:
+# All Future Projects
+### Below are all of the projects I want to include in my site:
 - [x] _Wobbly circle with noise_
 - [x] _Sierpinski Triangle_
 - [x] _Tic Tac Toe_
