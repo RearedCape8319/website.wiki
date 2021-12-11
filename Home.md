@@ -4,9 +4,9 @@
 + _Sierpinski Triangle_
 + _Tic Tac Toe_
 + _Patience Game_
++ _Hitomezashi Stitch Patterns_
 
 ### Future Projects:
-+ _Hitomezashi Stitch Patterns_
 + _Circle packing_
 + _Marching squares algorithm_
 + _A snake using inverse kinematics_
