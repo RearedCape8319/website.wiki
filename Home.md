@@ -5,9 +5,13 @@
 + _Tic Tac Toe_
 + _Patience Game_
 + _Hitomezashi Stitch Patterns_
++ _Marching Squares Algorithm_
++ _Random Game Chooser_
++ _Covid Test Reliability Calculator_
++ _Bézier Curve_
 
 ### Future Projects:
++ _Discrete Fourier Transform_
 + _Circle packing_
-+ _Marching squares algorithm_
 + _A snake using inverse kinematics_
 + _Frogger_
