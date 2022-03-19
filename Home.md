@@ -9,9 +9,9 @@
 + _Random Game Chooser_
 + _Covid Test Reliability Calculator_
 + _Bézier Curve_
++ _Discrete Fourier Transform_
 
 ### Future Projects:
-+ _Discrete Fourier Transform_
 + _Circle packing_
 + _A snake using inverse kinematics_
 + _Frogger_
