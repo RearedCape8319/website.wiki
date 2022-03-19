@@ -12,9 +12,17 @@
 + _Discrete Fourier Transform_
 
 ### Future Projects:
-+ _Circle packing_
-+ _A snake using inverse kinematics_
++ _Circle Packing_
++ _Inverse Kinematics_
 + _Frogger_
 + _Lorenz Attractor_
 + _Pythagoras Fractal_
-+ _3D supershape_
++ _3D Supershape_
++ _Maze Generator_
++ _Menger Sponge Fractal_
++ _Moser Circle_
++ _Monty Carlo Pi_
++ _Prime Spiral_
++ _Seven Segment Display_
++ _Tapcode Encoding
++ _Tree Dude_
