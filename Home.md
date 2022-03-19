@@ -15,3 +15,6 @@
 + _Circle packing_
 + _A snake using inverse kinematics_
 + _Frogger_
++ _Lorenz Attractor_
++ _Pythagoras Fractal_
++ _3D supershape_
