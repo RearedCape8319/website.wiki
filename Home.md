@@ -24,5 +24,5 @@
 + _Monty Carlo Pi_
 + _Prime Spiral_
 + _Seven Segment Display_
-+ _Tapcode Encoding
++ _Tapcode Encoding_
 + _Tree Dude_
