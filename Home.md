@@ -10,13 +10,13 @@
 + _Covid Test Reliability Calculator_
 + _Bézier Curve_
 + _Discrete Fourier Transform_
++ _Pythagoras Fractal_
 
 ### Future Projects:
 + _Circle Packing_
 + _Inverse Kinematics_
 + _Frogger_
 + _Lorenz Attractor_
-+ _Pythagoras Fractal_
 + _3D Supershape_
 + _Maze Generator_
 + _Menger Sponge Fractal_
