@@ -11,13 +11,13 @@
 + _Bézier Curve_
 + _Discrete Fourier Transform_
 + _Pythagoras Fractal_
++ _Lorenz Attractor_
++ _3D Supershape_
 
 ### Future Projects:
 + _Circle Packing_
 + _Inverse Kinematics_
 + _Frogger_
-+ _Lorenz Attractor_
-+ _3D Supershape_
 + _Maze Generator_
 + _Menger Sponge Fractal_
 + _Moser Circle_
