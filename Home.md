@@ -13,10 +13,10 @@
 + _Pythagoras Fractal_
 + _Lorenz Attractor_
 + _3D Supershape_
++ _Inverse Kinematics_
 
 ### Future Projects:
 + _Circle Packing_
-+ _Inverse Kinematics_
 + _Frogger_
 + _Maze Generator_
 + _Menger Sponge Fractal_
